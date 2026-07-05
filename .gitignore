@@ -1,11 +1,6 @@
 # Added by cargo for your build artifacts
 /target/
 
-# Remove this macro if you choose to manually manage your Cargo.lock file.
-# For binaries, it's recommended to commit Cargo.lock, but FlashDB is a library + binary.
-# Keeping it un-ignored is usually best for apps/servers.
-# Cargo.lock
-
 # IDE-specific files and folders
 .idea/
 .vscode/
