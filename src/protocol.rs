@@ -3,6 +3,8 @@ pub enum Command{
     Set { key: String, value: String },
     Setex { key: String, value: String, ttl: u64 },
     Del { key: String },
+    Ping,
+    Flush,
 }
 
 pub fn parse_command(input: &str) -> Result<Command, String>{
@@ -12,6 +14,8 @@ pub fn parse_command(input: &str) -> Result<Command, String>{
         .ok_or("Empty command")?
         .to_uppercase();
     match instruction.as_str() {
+        "PING" => Ok(Command::Ping),
+        "FLUSH" => Ok(Command::Flush),
         "GET" => {
             let key = parts
                 .next()
