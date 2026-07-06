@@ -1,7 +1,7 @@
 use tokio::io::{AsyncBufReadExt, AsyncWriteExt, BufReader};
 use tokio::net::TcpStream;
-use std::time::Duration;
 use tokio::net::TcpListener;
+use std::time::Duration;
 use flash_db::protocol::parse_command;
 use flash_db::protocol::Command;
 use flash_db::storage::FlashDb;
